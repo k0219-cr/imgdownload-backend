@@ -21,3 +21,7 @@ Run the test cases.
 ## Learn More
 
 To learn Fastify, check out the [Fastify documentation](https://fastify.dev/docs/latest/).
+
+## 프로젝트 개요
+- 언어 : js
+- 프레임워크 : Fastify
